@@ -1,0 +1,40 @@
+# ====================
+# ВАШ ПРОЕКТ с БД Flowers
+# ====================
+
+# 1. ИСПОЛНЯЕМЫЕ ФАЙЛЫ (из вашего скриншота)
+WindowsFormsApplication21.exe
+WindowsFormsApplication21.exe.config
+WindowsFormsApplication21.pdb
+WindowsFormsApplication21.vshost.*
+*.exe
+*.dll
+*.pdb
+*.config
+
+# 2. БАЗА ДАННЫХ ACCESS (FlowersDatabase)
+FlowersDatabase.*
+*.mdb
+*.accdb
+*.ldb
+
+# 3. ПАПКИ Visual Studio
+bin/
+obj/
+.vs/
+TestResults/
+[Tt]emp/
+[Rr]eleases/
+
+# 4. ФАЙЛЫ НАСТРОЕК
+*.user
+*.suo
+*.cache
+*.userosscache
+*.sln.docstates
+
+# 5. ВАШИ ФАЙЛЫ (которые оставляем в Git):
+# *.cs - исходный код
+# *.resx - ресурсы форм  
+# *.csproj - файл проекта
+# *.sln - файл решения
